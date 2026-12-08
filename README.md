@@ -1,5 +1,7 @@
-# Jonathan Leitschuh
+# ECO-SYS Microservice Reference Architecture
 
-![ Jonathan Leitschuh ](https://github.com/jlleitschuh.png?size=200)
+**Domain:** Cloud and system architecture
 
-GitHub profile: https://github.com/jlleitschuh
+**Project concept:** Define modular service boundaries, API contracts, event flows, observability, and deployment patterns.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
