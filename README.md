@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-microservice-reference-architecture) | [README](https://github.com/simoouahbiGHALINOA/eco-microservice-reference-architecture#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-microservice-reference-architecture/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Microservice Reference Architecture
+
+**About 🧭:** Microservice Reference Architecture is an ECO-SYS project concept for 🧩 Cloud and system architecture, documented in a dedicated repository.
+
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-microservice-reference-architecture/](https://simoouahbighalinoa.github.io/eco-microservice-reference-architecture/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧅
+
+🐌 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
